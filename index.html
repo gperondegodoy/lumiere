@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lumière — a community for movie lovers</title>
+<style>
+  :root { --bg:#15120f; --tx:#f4efe6; --mut:#b9b1a4; --ac:#c9a24b; --card:#201b17; color-scheme: dark; }
+  @media (prefers-color-scheme: light) { :root { --bg:#faf7f2; --tx:#1d1a16; --mut:#6b6459; --ac:#8a6a1f; --card:#fff; color-scheme: light; } }
+  body { margin:0; background:var(--bg); color:var(--tx); font:17px/1.6 Georgia, "Times New Roman", serif; }
+  main { max-width:720px; margin:0 auto; padding:48px 20px 64px; }
+  h1 { font-size:44px; margin:0 0 4px; font-weight:normal; letter-spacing:.02em; }
+  .tag { color:var(--ac); font-size:19px; margin:0 0 32px; }
+  h2 { font-size:21px; margin:36px 0 8px; font-weight:normal; color:var(--ac); }
+  p, li { color:var(--tx); }
+  ul { padding-left:22px; }
+  .card { background:var(--card); border-radius:12px; padding:16px 20px; margin-top:28px; color:var(--mut); font-size:15px; }
+  footer { margin-top:48px; color:var(--mut); font-size:14px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Lumière</h1>
+  <p class="tag">A community for movie lovers.</p>
+
+  <p>Lumière is a free Android app, currently in development (closed testing), where people talk about films.
+  Every film has its own community, with topics and comments created by the people who use the app.</p>
+
+  <h2>How the app works</h2>
+  <ul>
+    <li>A floating magnifier button recognizes the title of the film shown on the user's own screen. The screen image is processed on the device and is never uploaded.</li>
+    <li>Each film gets a community page where members can join, start topics and comment, with spoiler tags, reporting and blocking tools.</li>
+  </ul>
+
+  <h2>How Lumière uses TMDB</h2>
+  <ul>
+    <li>To look up a film from its title and release year, and to find its TMDB movie ID.</li>
+    <li>To show the film's title, release year and poster on the film's community page.</li>
+    <li>Lumière stores only the TMDB movie ID. Other TMDB data is fetched when it is displayed and is not republished, resold or redistributed.</li>
+  </ul>
+
+  <h2>Status</h2>
+  <p>Non-commercial project in development. No advertising and no payments. If the project ever becomes commercial, a commercial agreement with TMDB will be requested first.</p>
+
+  <div class="card">
+    This product uses the TMDB API but is not endorsed or certified by TMDB.<br>
+    Lumière is not affiliated with Letterboxd.
+  </div>
+
+  <h2>Em português</h2>
+  <p>O Lumière é um aplicativo Android gratuito, em desenvolvimento, para conversar sobre filmes. Cada filme tem uma comunidade própria, com tópicos e comentários. O app usa a API do TMDB apenas para identificar o filme e mostrar título, ano e pôster.</p>
+
+  <footer>Contact: [your e-mail here]</footer>
+</main>
+</body>
+</html>
